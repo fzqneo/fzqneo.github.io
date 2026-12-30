@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Google Deepmind, Mountain View, California
+subtitle: San Francisco Bay Area, California
 
 profile:
   align: right
@@ -24,7 +24,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I work at Google Deepmind in Mountain View, California. My current focus is on GenAI systems and TPU performance of Gemini.
+I work on AI systems at a startup in San Francisco. Previously, I worked at Google Deepmind in Mountain View, California, where I focused on GenAI systems and TPU performance of Gemini.
 
 I received my PhD in Computer Science from Carnegie Mellon University, advised by Prof. [Mahadev Satyanarayanan](https://www.cs.cmu.edu/~satya/), where I researched mobile-edge computing and computer vision applications. I received MPhil, advised by Prof. [Eric Lo](https://www.cse.cuhk.edu.hk/~ericlo), and BSc from the Hong Kong Polytechnic University, where I researched architecture-aware database systems. I was awarded the [Croucher Foundation Doctoral Scholarship](https://croucher.org.hk/en/news/welcome-croucher-class-of-2017) along with seven other recipients in 2017.
 
